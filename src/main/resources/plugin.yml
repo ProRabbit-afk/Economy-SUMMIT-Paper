@@ -1,0 +1,39 @@
+name: EconomySUMMIT
+version: 1.0.0
+main: com.summit.economy.EconomySummitPlugin
+api-version: '1.21'
+description: DonutSMP-style economy plugin with /shop, /sell, /ah, /orders, and kill-steal.
+commands:
+  shop:
+    description: Opens the categorized server shop GUI
+    usage: /shop
+  sell:
+    description: Opens the live item sell chest GUI
+    usage: /sell
+  sellhand:
+    description: Sells the item in your main hand
+    usage: /sellhand
+  ah:
+    description: Opens the Auction House or lists an item
+    usage: /ah [sell <price>]
+  orders:
+    description: Opens active player buy orders
+    usage: /orders
+  order:
+    description: Creates a new buy order
+    usage: /order <material> <amount> <priceEach>
+  bal:
+    description: Checks your balance
+    aliases: [balance]
+    usage: /bal [player]
+  pay:
+    description: Sends money to another player
+    usage: /pay <player> <amount>
+  eco:
+    description: Admin economy management
+    permission: economysummit.admin
+    usage: /eco <give|take|set|reload>
+permissions:
+  economysummit.admin:
+    description: Allows managing player balances and reloading config
+    default: op
